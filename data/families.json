@@ -1,0 +1,209 @@
+[
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "industrial",
+  "name_en": "Industrial arms, cobots, building and inspection",
+  "name_fr": "Bras industriels, cobots, chantier et inspection",
+  "summary_en": "This is the part of robotics that works at scale: 603,307 industrial robots installed in 2025 and about 5.1 million in service. China takes about 59% of new installations, Europe is falling. Collaborative robots stay at 11% of the total. The IFR says that robots that learn from simulation and experience are not yet industry-grade. On building sites, work led by an operator still dominates.",
+  "summary_fr": "C'est la partie de la robotique qui travaille à grande échelle : 603 307 robots industriels installés en 2025, environ 5,1 millions en service. La Chine prend environ 59 % des nouvelles installations, l'Europe recule. Les robots collaboratifs restent à 11 % du total. L'IFR dit que les robots qui apprennent par simulation et expérience n'ont pas encore le niveau industriel. Sur les chantiers, le travail conduit par un opérateur domine encore."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "logistics",
+  "name_en": "Warehouses and logistics",
+  "name_fr": "Entrepôts et logistique",
+  "summary_en": "Mobile robots that carry shelves and bins are an established market, often sold as a service. Truck unloading and item picking are spreading more slowly, with fleets counted in tens or low hundreds. Projects also stop: Amazon stopped using Blue Jay four months after presenting it, and Kroger closed three automated centres.",
+  "summary_fr": "Les robots mobiles qui portent étagères et bacs forment un marché établi, souvent vendu comme un service. Le déchargement de camions et la prise d'objets se répandent plus lentement, avec des parcs de quelques dizaines ou quelques centaines de machines. Des projets s'arrêtent aussi : Amazon n'utilise plus Blue Jay quatre mois après l'avoir présenté, et Kroger a fermé trois centres automatisés."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "humanoids",
+  "name_en": "Humanoids",
+  "name_fr": "Humanoïdes",
+  "summary_en": "Shipments multiplied by about five in a year: IDC counts nearly 25,000 in the first half of 2026. Production is another figure: China's industry ministry speaks of more than 40,000 made in the same half. For Unitree, which published detailed accounts for its stock market listing, the research and education category, which also includes technology companies and individual developers, made 73.6% of humanoid revenue in January to September 2025. The IFR says most current applications remain specialized and often need human teleoperation. No factory customer has published a lasting fleet with its failure rate among the sources read here.",
+  "summary_fr": "Les livraisons ont été multipliées par environ cinq en un an : IDC en compte près de 25 000 au premier semestre 2026. La production est un autre chiffre : le ministère chinois de l'industrie parle de plus de 40 000 exemplaires fabriqués sur le même semestre. Chez Unitree, qui a publié des comptes détaillés pour son entrée en bourse, la catégorie recherche et enseignement, qui inclut aussi des entreprises technologiques et des développeurs individuels, a fait 73,6 % du chiffre d'affaires des humanoïdes de janvier à septembre 2025. L'IFR dit que la plupart des usages restent spécialisés et demandent souvent une téléopération humaine. Dans les sources lues ici, aucun client industriel n'a publié un parc durable avec son taux d'échec."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "quadrupeds",
+  "name_en": "Quadrupeds",
+  "name_fr": "Quadrupèdes",
+  "summary_en": "Robot dogs have a real job, inspection of industrial sites, and a larger market in education, research and entertainment. Counterpoint estimates nearly 35,000 shipped in the first half of 2026. Parcel delivery on legs is still a pilot.",
+  "summary_fr": "Les robots chiens ont un vrai métier, l'inspection de sites industriels, et un marché plus large dans l'enseignement, la recherche et le spectacle. Counterpoint estime à près de 35 000 les livraisons du premier semestre 2026. La livraison de colis sur pattes reste un essai."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "manipulation",
+  "name_en": "Hands, handling and space arms",
+  "name_fr": "Mains, manipulation et bras spatiaux",
+  "summary_en": "Hands are a weak point. A laboratory skin wears out after 2,000 to 4,000 grasps, and Agility chose swappable grippers because it finds five-finger hands not durable enough for industrial work. Repeated parcel handling now approaches human speed in the maker's own test. In orbit, a satellite with two arms was launched in July 2026 and has not started its service work.",
+  "summary_fr": "Les mains sont un point faible. Une peau de laboratoire s'use après 2 000 à 4 000 saisies, et Agility a choisi des pinces interchangeables parce qu'elle juge les mains à cinq doigts trop peu durables pour l'industrie. La manipulation répétée de colis approche la vitesse humaine dans l'essai du fabricant lui-même. En orbite, un satellite à deux bras lancé en juillet 2026 n'a pas commencé son travail."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "drones",
+  "name_en": "Civil drones",
+  "name_fr": "Drones civils",
+  "summary_en": "Drone delivery is no longer a demonstration: Wing says it made more than one million US deliveries in 2026. The rule that would make long flights routine in the United States was still unpublished at the end of December. New DJI products are shut out of the US market.",
+  "summary_fr": "La livraison par drone n'est plus une démonstration : Wing annonce plus d'un million de livraisons aux États-Unis en 2026. La règle qui rendrait les vols lointains ordinaires aux États-Unis n'était pas encore publiée fin décembre. Les nouveaux produits DJI sont exclus du marché américain."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "vehicles",
+  "name_en": "Self-driving vehicles",
+  "name_fr": "Véhicules autonomes",
+  "summary_en": "Robotaxis are the clearest success of autonomy, and they came later than promised. Waymo says it gave more than 925,000 rides in one week of December 2026. An independent study finds that Waymo's rate of police-reportable crashes is 68% lower than that of human drivers, with a less favourable result in Austin on a small sample. Recalls, a freeway ban in California and a pause in new licences in China show that the authorities still set the pace. The two US driverless truck fleets recorded here number in the tens.",
+  "summary_fr": "Les robotaxis sont la réussite la plus nette de l'autonomie, et ils sont arrivés plus tard que promis. Waymo annonce plus de 925 000 courses en une semaine de décembre 2026. Une étude indépendante trouve pour Waymo un taux d'accidents à déclarer à la police inférieur de 68 % à celui des conducteurs humains, avec un résultat moins favorable à Austin sur un petit échantillon. Des rappels, une interdiction d'autoroute en Californie et une pause des nouvelles licences en Chine montrent que les autorités fixent encore le rythme. Les deux parcs américains de camions sans conducteur recensés ici se comptent en dizaines."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "medical",
+  "name_en": "Surgery, care and exoskeletons",
+  "name_fr": "Chirurgie, soin et exosquelettes",
+  "summary_en": "Surgical robots are common and almost entirely driven by a surgeon: about 906,000 da Vinci procedures in one quarter, and no fully autonomous device authorized by the FDA as of July 2026. Trials do not show that a robot always does better. Autonomous gallbladder steps have been completed on excised organs and, in a preprint, in live pigs.",
+  "summary_fr": "Les robots chirurgicaux sont courants et presque entièrement conduits par un chirurgien : environ 906 000 opérations da Vinci en un trimestre, et aucun appareil entièrement autonome autorisé par la FDA en juillet 2026. Les essais ne montrent pas qu'un robot fait toujours mieux. Des étapes autonomes d'ablation de la vésicule ont été réussies sur des organes prélevés et, dans une prépublication, sur des porcs vivants."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "agriculture",
+  "name_en": "Farming",
+  "name_fr": "Agriculture",
+  "summary_en": "Milking and targeted spraying are established: 45.7% of the Swedish herds in milk recording are milked by robot, and Deere counts about 12 million acres sprayed with its camera system in 2026. Harvesting and small weeding robots remain fragile businesses: advanced.farm closed and Naïo filed for receivership in 2025.",
+  "summary_fr": "La traite et la pulvérisation ciblée sont établies : 45,7 % des troupeaux suédois suivis au contrôle laitier sont traits par robot, et Deere compte environ 12 millions d'acres traités avec son système à caméras en 2026. La récolte et les petits robots de désherbage restent des activités fragiles : advanced.farm a fermé et Naïo a été placé en redressement judiciaire en 2025."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "domestic",
+  "name_en": "Home",
+  "name_fr": "Maison",
+  "summary_en": "Most robots that people own at home are vacuum cleaners and mowers, sold by the tens of millions. Humanoids for the home are at the stage of pre-orders and small tests, with remote help from staff. Connected home robots have shown serious security flaws.",
+  "summary_fr": "La plupart des robots que les gens possèdent chez eux sont des aspirateurs et des tondeuses, vendus par dizaines de millions. Les humanoïdes domestiques en sont aux précommandes et aux petits essais, avec l'aide à distance d'employés. Les robots connectés de la maison ont montré de graves failles de sécurité."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "defence",
+  "name_en": "Defence",
+  "name_fr": "Défense",
+  "summary_en": "War uses unmanned machines on a very large scale. Ukraine counts 203,019 logistics and evacuation missions by ground robots in eleven months; that count does not cover other uses. Production figures come from the warring parties and often mix capacity with output. The UN General Assembly voted a resolution on autonomous weapons that creates no new binding restriction.",
+  "summary_fr": "La guerre emploie des machines sans équipage à très grande échelle. L'Ukraine compte 203 019 missions de logistique et d'évacuation par robots terrestres en onze mois ; ce décompte ne couvre pas les autres usages. Les chiffres de production viennent des belligérants et mêlent souvent capacité et production réelle. L'Assemblée générale de l'ONU a voté une résolution sur les armes autonomes qui ne crée aucune restriction contraignante nouvelle."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "soft",
+  "name_en": "Soft robotics",
+  "name_fr": "Robotique molle",
+  "summary_en": "The commercial use today is the soft gripper for food and fragile goods. Artificial muscles and heart sleeves stay in the laboratory or in first trials, held back by voltage, lifetime and the need for compressed air.",
+  "summary_fr": "L'usage commercial actuel est la pince souple pour l'alimentaire et les objets fragiles. Les muscles artificiels et les manchons cardiaques restent au laboratoire ou en premiers essais, freinés par la tension électrique, la durée de vie et le besoin d'air comprimé."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "research",
+  "name_en": "Research",
+  "name_fr": "Recherche",
+  "summary_en": "The strongest results of the year concern learned locomotion, table tennis at a high level and data generation for humanoids. The most useful papers for a reader are the audits: models that score over 90% on a familiar benchmark can fall to zero when the scene changes.",
+  "summary_fr": "Les résultats les plus forts de l'année portent sur la locomotion apprise, le tennis de table de haut niveau et la production de données pour humanoïdes. Les articles les plus utiles au lecteur sont les audits : des modèles à plus de 90 % sur un banc connu peuvent tomber à zéro quand la scène change."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "open_source",
+  "name_en": "Open source",
+  "name_fr": "Open source",
+  "summary_en": "A pair of learning arms costs about 230 dollars in parts, 3D-printed pieces not included, and the main simulators and robot libraries are free. Two warnings: Nvidia agreed to buy Hugging Face, which maintains LeRobot, and an open humanoid company cancelled its orders in 2025. Open weights do not always mean free commercial use.",
+  "summary_fr": "Une paire de bras d'apprentissage coûte environ 230 dollars de pièces, sans les éléments imprimés en 3D, et les principaux simulateurs et bibliothèques sont libres. Deux avertissements : Nvidia s'est engagé à racheter Hugging Face, qui maintient LeRobot, et une entreprise d'humanoïdes ouverts a annulé ses commandes en 2025. Des poids ouverts ne signifient pas toujours un usage commercial libre."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "stack_ai",
+  "name_en": "Models: vision-language-action, world models, simulation",
+  "name_fr": "Modèles : vision-langage-action, modèles du monde, simulation",
+  "summary_en": "Makers often report 40% to 60% success on tasks or homes new to the robot. Independent boards vary with the test: the first entry reaches 30.67% on RoboChallenge Table30 V2, and 70% on its ZERO test of unseen tasks, where it is a general language model. Such models now lead several boards when they drive a robot, but they are slow, and two of them scored 0 of 36 on six everyday tasks. World models such as JEPA have good results on grasping, on few tasks and few trials.",
+  "summary_fr": "Les fabricants annoncent souvent 40 à 60 % de réussite sur des tâches ou dans des maisons nouvelles pour le robot. Les classements indépendants varient selon le test : la première entrée atteint 30,67 % sur RoboChallenge Table30 V2, et 70 % sur son test ZERO de tâches inconnues, où c'est un modèle de langage généraliste. Ces modèles mènent désormais plusieurs classements quand ils pilotent un robot, mais ils sont lents, et deux d'entre eux ont fait 0 sur 36 dans six tâches courantes. Les modèles du monde comme JEPA ont de bons résultats en saisie, sur peu de tâches et peu d'essais."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "stack_data",
+  "name_en": "Training data and remote operation",
+  "name_fr": "Données d'entraînement et téléopération",
+  "summary_en": "Video filmed from the worker's point of view has become the main fuel, because it is far cheaper than remote operation of a robot. Volumes went from hundreds of hours to hundreds of thousands. The people who are filmed do not always know what the images are for.",
+  "summary_fr": "La vidéo filmée du point de vue du travailleur est devenue le principal carburant, parce qu'elle coûte bien moins cher que la téléopération d'un robot. Les volumes sont passés de centaines d'heures à des centaines de milliers. Les personnes filmées ne savent pas toujours à quoi servent les images."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "stack_hardware",
+  "name_en": "Parts: actuators, touch, batteries, computing",
+  "name_fr": "Pièces : actionneurs, toucher, batteries, calcul",
+  "summary_en": "McKinsey estimates that actuators make 40% to 60% of the parts bill of a humanoid. Some Chinese parts cost about half as much as in 2024. China made 94% of sintered permanent magnets in 2024 and now requires export licences for some legged robots and joints. Batteries give 90 minutes to 5 hours according to the makers.",
+  "summary_fr": "McKinsey estime que les actionneurs font 40 à 60 % du coût des pièces d'un humanoïde. Certaines pièces chinoises coûtent environ moitié moins qu'en 2024. La Chine a fabriqué 94 % des aimants permanents frittés en 2024 et exige désormais des licences d'exportation pour certains robots à pattes et certaines articulations. Les batteries tiennent de 90 minutes à 5 heures selon les fabricants."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "stack_safety",
+  "name_en": "Safety and security",
+  "name_fr": "Sûreté et sécurité informatique",
+  "summary_en": "Fixed robots have mature standards. Legged machines that fall when power is cut do not: ISO 25785-1 is still being written. Researchers have published flaws that gave full control of several Unitree robots; the company said in September 2025 that most of the fixes were done.",
+  "summary_fr": "Les robots fixes ont des normes mûres. Les machines à pattes, qui tombent si l'on coupe le courant, n'en ont pas : ISO 25785-1 est encore en cours d'écriture. Des chercheurs ont publié des failles qui donnaient le contrôle complet de plusieurs robots Unitree ; l'entreprise a dit en septembre 2025 que la plupart des corrections étaient faites."
+ },
+ {
+  "note_en": "Can robots lower the prices that software does not? Marc Andreessen, who invests in AI and co-leads a Federal Reserve task force on productivity, told its conference in November 2026 that health care, education and housing will keep getting more expensive because the law slows change there. The economist William Baumol gave another reason in the 1960s: work that needs human time costs more as wages rise elsewhere. Robots are one possible answer to the second reason, since they act on the work itself. The facts collected here do not show it yet. In a review of randomised trials, robot-assisted surgery cost more in 33 of 36 trials. In Japanese nursing homes, robot adoption is associated with more staff, not fewer, without proof of cause. On building sites, work led by an operator dominates, and no home humanoid delivery had been announced by 28 December 2026. A fall in prices would first appear as cheaper hours in published accounts of hospitals, builders or home care services.",
+  "note_fr": "Les robots peuvent-ils faire baisser les prix que le logiciel ne fait pas baisser ? Marc Andreessen, qui investit dans l'IA et codirige un groupe de travail de la Réserve fédérale sur la productivité, a dit à sa conférence de novembre 2026 que la santé, les études et le logement continueront de renchérir parce que la loi y freine le changement. L'économiste William Baumol donnait une autre raison dans les années 1960 : un travail qui demande du temps humain coûte plus cher quand les salaires montent ailleurs. Les robots sont une réponse possible à cette seconde raison, puisqu'ils agissent sur le travail lui-même. Les faits réunis ici ne le montrent pas encore. Dans une revue d'essais randomisés, la chirurgie assistée par robot coûtait plus cher dans 33 essais sur 36. Dans les maisons de retraite japonaises, l'adoption de robots est associée à plus de personnel, pas moins, sans preuve de cause. Sur les chantiers, le travail conduit par un opérateur domine, et aucune livraison d'humanoïde domestique n'était annoncée au 28 décembre 2026. Une baisse de prix se verrait d'abord dans des heures moins chères, dans les comptes publiés d'hôpitaux, de constructeurs ou de services d'aide à domicile.",
+  "id": "economy",
+  "name_en": "Money, prices and countries",
+  "name_fr": "Argent, prix et pays",
+  "summary_en": "PitchBook counts 50.4 billion dollars raised in nine months of 2026. In a separate count by F-Prime, about 84% of the money came in rounds of 250 million dollars or more. The cost of an hour of humanoid work is modelled, not measured, and ranges from 14 to 140 dollars depending on hours, productivity, supervision, and whether the robot is bought or rented.",
+  "summary_fr": "PitchBook compte 50,4 milliards de dollars levés en neuf mois de 2026. Dans un décompte séparé de F-Prime, environ 84 % de l'argent vient de tours de 250 millions de dollars ou plus. Le coût d'une heure de travail d'humanoïde est modélisé, pas mesuré, et va de 14 à 140 dollars selon les heures, la productivité, la supervision et le choix d'acheter ou de louer le robot."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "jobs",
+  "name_en": "Jobs",
+  "name_fr": "Emploi",
+  "summary_en": "Studies of industrial robots give different answers by country, and a 2025 review of 33 studies finds a minimal overall effect. The recent alarm on young workers concerns generative AI in office work, not robots, and the size of the effect is debated. A study by the AI company Anthropic, rated by its own model, finds that robots can do 74% of physical tasks, mostly in controlled settings, but compete on cost with people for only 0.3% of work.",
+  "summary_fr": "Les études sur les robots industriels donnent des réponses différentes selon les pays, et une revue de 33 études parue en 2025 trouve un effet global minime. L'alerte récente sur les jeunes travailleurs concerne l'IA générative dans les bureaux, pas les robots, et l'ampleur de l'effet est débattue. Une étude de l'entreprise d'IA Anthropic, notée par son propre modèle, trouve que les robots savent faire 74 % des tâches physiques, surtout en milieu contrôlé, mais ne rivalisent en coût avec des personnes que pour 0,3 % du travail."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "regulation",
+  "name_en": "Rules",
+  "name_fr": "Règles",
+  "summary_en": "The EU Machinery Regulation applies from 20 January 2027. The United States closes its market to many new foreign mobile robots and drones through radio authorisations. China writes standards for humanoids and driverless cars, and controls exports.",
+  "summary_fr": "Le règlement européen sur les machines s'applique à partir du 20 janvier 2027. Les États-Unis ferment leur marché à beaucoup de nouveaux robots mobiles et de drones étrangers par les autorisations radio. La Chine écrit des normes pour les humanoïdes et les voitures sans conducteur, et contrôle ses exportations."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "forecasts",
+  "name_en": "Published forecasts",
+  "name_fr": "Prévisions publiées",
+  "summary_en": "Among the worldwide or unspecified forecasts plotted here, humanoid sales differ by a factor of about eight for 2030 and thirty for 2035. Goldman Sachs and Morgan Stanley each raised theirs in 2026. Interview statements by well-known people are kept here with their interests, and separately from studies.",
+  "summary_fr": "Parmi les prévisions mondiales ou sans zone précisée tracées ici, les ventes d'humanoïdes varient d'un facteur huit environ pour 2030 et trente pour 2035. Goldman Sachs et Morgan Stanley ont chacune relevé la leur en 2026. Les propos de personnalités en entretien sont gardés ici avec leurs intérêts, à part des études."
+ },
+ {
+  "note_en": "",
+  "note_fr": "",
+  "id": "art",
+  "name_en": "Cinema and art",
+  "name_fr": "Cinéma et art",
+  "summary_en": "On set, robots mostly move cameras: a Bolt on track is listed at 4,350 dollars a day in New York for the robot alone, from 6,930 with crew and transport. In parks, machines such as Disney's Olaf balance by themselves while a person puppeteers them. In galleries, artists have used industrial arms and drawing robots for years, usually with programmed movement.",
+  "summary_fr": "Sur un plateau, les robots déplacent surtout des caméras : un Bolt sur rail est affiché à 4 350 dollars par jour à New York pour le robot seul, à partir de 6 930 avec équipe et transport. Dans les parcs, des machines comme l'Olaf de Disney tiennent seules en équilibre pendant qu'une personne les anime. Dans les galeries, des artistes emploient depuis des années des bras industriels et des robots dessinateurs, en général avec des mouvements programmés."
+ }
+]

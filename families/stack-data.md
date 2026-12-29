@@ -1,0 +1,21 @@
+[English](stack-data.md) · [Français](stack-data.fr.md) · [Index](README.md)
+
+# Training data and remote operation
+
+Video filmed from the worker's point of view has become the main fuel, because it is far cheaper than remote operation of a robot. Volumes went from hundreds of hours to hundreds of thousands. The people who are filmed do not always know what the images are for.
+
+## Facts
+
+- Figure says it has paid 15 million US dollars to contributors of its Index app, who had uploaded more than 16 million videos by 25 August 2026. (stated by the company or party concerned, [Introducing Index](https://www.figure.ai/news/introducing-index), 2026-08-25)
+- GR00T 2 is pretrained on 402,730 hours of egocentric human video, 10,184 hours of handheld gripper demonstrations and 23,500 hours of robot teleoperation. (stated by the company or party concerned, [GR00T 2 project page](https://research.nvidia.com/labs/gear/gr00t-2), 2026-11)
+- NVIDIA researchers report a log-linear relation between the amount of egocentric human video (1,000 to 20,000 hours) and validation loss (R² = 0.9983), and a 54% higher average success rate than without pretraining on a 22-degree-of-freedom hand. (stated by the company or party concerned, [EgoScale project page](https://research.nvidia.com/labs/gear/egoscale/), 2026-02-19)
+- The Open X-Embodiment dataset contains more than 1 million real robot trajectories from 22 robot embodiments. (checked in a primary or independent source, [Open X-Embodiment project page](https://robotics-transformer-x.github.io/), 2023)
+- DROID holds 76,000 demonstration trajectories, or 350 hours, collected in 564 scenes by 50 data collectors over 12 months. (checked in a primary or independent source, [DROID project page](https://droid-dataset.github.io/), 2024)
+- The AgiBot World technical report describes 1,001,552 trajectories totalling 2,976.4 hours over 217 tasks. (checked in a primary or independent source, [AgiBot World Colosseo](https://arxiv.org/html/2503.06669), 2025-03)
+- The AgiBot World 2026 dataset, collected in real environments on the AgiBot G2 robot, is published under CC BY-NC-SA 4.0, which excludes commercial use. (checked in a primary or independent source, [agibot-world/AgiBotWorld2026](https://huggingface.co/datasets/agibot-world/AgiBotWorld2026), 2026)
+- Egocentric-100K offers 100,405 hours of head-camera factory video under the Apache 2.0 licence. (checked in a primary or independent source, [builddotai/Egocentric-100K dataset card](https://huggingface.co/datasets/builddotai/Egocentric-100K), 2025)
+- HubEgo-100K, announced as 100,000 hours of first-person work video, had 30,120 hours from 24,333 contributors released under CC BY 4.0 in December 2026. (checked in a primary or independent source, [HubLabs/HubEgo-100K dataset card](https://huggingface.co/datasets/HubLabs/HubEgo-100K), 2026-12)
+- A December 2026 trade estimate puts bulk raw egocentric video at 2 to 5 US dollars per hour and teleoperation on a buyer's own robot in the United States at 50 to 200 dollars per hour. (estimate or opinion, [Robot Training Data Prices: Why Hours Are Getting Cheaper](https://embodiedinsights.ai/articles/robot-training-data-prices-value-not-hours), 2026-12-17)
+- Spirit AI reports that action prediction error of Spirit v1.8 keeps falling up to 100,000 hours of pretraining data, with no clear saturation in that range. (stated by the company or party concerned, [Spirit v1.8: Improve the Curve Before Scaling the Data](https://www.spirit-ai.com/en/research/spirit-v1-8), 2026-12-08)
+- China had more than 70 training grounds for embodied AI open at the end of June 2026, and over 40 more being built or planned, according to the state research institute CAICT. (estimate or opinion, [China Opens 70-Plus Embodied-AI Training Grounds](https://pandaily.com/china-embodied-ai-training-grounds-70-plus-dataset-standard-nov-1), 2026-09-22)
+- In India, factory workers are filmed to produce robot training data; one of them, paid 90 dollars a month for her factory job, told NPR that nobody had explained it to her. (checked in a primary or independent source, [These workers help train robots who could one day steal their jobs](https://www.kuow.org/npr-news/2026-10-14/these-workers-help-train-robots-who-could-one-day-steal-their-jobs), 2026-10-14)

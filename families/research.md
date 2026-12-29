@@ -1,0 +1,18 @@
+[English](research.md) · [Français](research.fr.md) · [Index](README.md)
+
+# Research
+
+The strongest results of the year concern learned locomotion, table tennis at a high level and data generation for humanoids. The most useful papers for a reader are the audits: models that score over 90% on a familiar benchmark can fall to zero when the scene changes.
+
+## Facts
+
+- The RSS 2026 Outstanding Paper Award went to FlashSAC, a faster and more stable off-policy reinforcement learning method for high-dimensional robot control. (checked in a primary or independent source, [Awards, Robotics: Science and Systems 2026](https://roboticsconference.org/2026/program/awards/), 2026-07)
+- ICRA 2026 in Vienna named SymSkill (long-horizon manipulation from unlabeled demonstrations) and OmniRetarget (humanoid data generation) as best conference papers. (checked in a primary or independent source, [IEEE ICRA Best Conference Paper Award (IEEE RAS)](https://www.ieee-ras.org/awards-recognition/conference-awards/ieee-icra-best-conference-paper-award/), 2026)
+- A Chinese tech outlet reports that CoRL 2026 (Austin, November) gave its best paper award to SuperMimic, a UC Berkeley humanoid whole-body control method, and best student paper to RoboTTT. (stated by the company or party concerned, [机器人顶会CoRL放榜 (ifeng tech)](https://tech.ifeng.com/c/8xzSPY04jwK), 2026-11-12)
+- A Science Robotics paper of July 2026 shows a quadruped crossing stairs, gaps and branches with one onboard policy, with instantaneous peaks up to 6 m/s. (checked in a primary or independent source, [Agile perceptive multi-skill locomotion for quadrupedal robots in the wild](https://arxiv.org/abs/2607.13579), 2026-07-15)
+- In the April 2025 matches behind its Nature paper, Sony AI's table tennis robot Ace won 3 of 5 matches against elite players and 1 of 7 against professionals; in March 2026 it beat each of three professionals at least once. (checked in a primary or independent source, [Sony's table tennis robot beats top players (heise, on the Nature paper)](https://heise.de/-11269518), 2026-04)
+- LIBERO-PRO reports that models scoring over 90% on the standard LIBERO benchmark fall to 0.0% in its generalised setting, which points to memorisation. (checked in a primary or independent source, [LIBERO-PRO (arXiv 2510.03827)](https://arxiv.org/abs/2510.03827), 2025-10-04)
+- A November 2026 preprint finds that X-VLA and pi0.5 both score about 98% on LIBERO-Object standard starts but 22.1% and 89.5% respectively on other placements. (checked in a primary or independent source, [Success Rates Are Not Model Properties (arXiv 2611.38676)](https://arxiv.org/abs/2611.38676), 2026-11-28)
+- RoboArena ranks generalist robot policies by double-blind pairwise comparisons on real robots run by several labs, so it gives relative preference rather than an absolute success rate. (checked in a primary or independent source, [RoboArena (arXiv 2506.18123)](https://arxiv.org/html/2506.18123v2), 2025-11-29)
+- A November 2026 survey finds evidence still limited for zero-shot transfer of contact-rich skills between different hands, long-duration reliability and cross-sensor tactile generalisation. (checked in a primary or independent source, [Dexterous Robotic Hands in the Foundation-Model Era (arXiv 2611.06724)](https://arxiv.org/abs/2611.06724), 2026-11-04)
+- An automated laboratory guided by GPT-5 tested more than 36,000 protein synthesis mixtures; OpenAI reports a 40% lower protein production cost, shown on one protein only, and says people were still needed to handle reagents. (stated by the company or party concerned, [GPT-5 lowers the cost of cell-free protein synthesis](https://openai.com/index/gpt-5-lowers-protein-synthesis-cost), 2026-02-05)

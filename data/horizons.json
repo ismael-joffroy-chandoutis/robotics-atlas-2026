@@ -1,0 +1,816 @@
+[
+ {
+  "id": "h2027-01",
+  "year": 2027,
+  "level": "likely",
+  "family": "industrial",
+  "confidence": "high",
+  "statement_en": "Factories install more than 600,000 industrial robots in the year, more than half of them in China.",
+  "statement_fr": "Les usines installent plus de 600 000 robots industriels dans l'année, dont plus de la moitié en Chine.",
+  "signals_en": "two quarters in a row of falling orders at the large makers, or a sharp fall in Chinese demand.",
+  "signals_fr": "deux trimestres de suite de commandes en baisse chez les grands fabricants, ou une forte chute de la demande chinoise.",
+  "basis": [
+   "industrial-001",
+   "industrial-004",
+   "forecasts-002",
+   "industrial-021",
+   "industrial-028"
+  ]
+ },
+ {
+  "id": "h2027-02",
+  "year": 2027,
+  "level": "likely",
+  "family": "vehicles",
+  "confidence": "high",
+  "statement_en": "Robotaxis with nobody on board carry passengers in more US and Chinese cities, and recalls or local bans continue.",
+  "statement_fr": "Des robotaxis sans personne à bord transportent des passagers dans davantage de villes américaines et chinoises, et les rappels ou interdictions locales continuent.",
+  "signals_en": "a serious accident followed by a national suspension.",
+  "signals_fr": "un accident grave suivi d'une suspension nationale.",
+  "basis": [
+   "vehicles-001",
+   "vehicles-003",
+   "vehicles-008",
+   "regulation-002",
+   "vehicles-018"
+  ]
+ },
+ {
+  "id": "h2027-03",
+  "year": 2027,
+  "level": "likely",
+  "family": "medical",
+  "confidence": "high",
+  "statement_en": "Robot-assisted operations keep growing by about 10% a year or more, with a surgeon in control.",
+  "statement_fr": "Les opérations assistées par robot continuent de croître d'environ 10 % par an ou plus, avec un chirurgien aux commandes.",
+  "signals_en": "a change in reimbursement, or trials showing harm.",
+  "signals_fr": "un changement de remboursement, ou des essais montrant un effet nocif.",
+  "basis": [
+   "medical-004",
+   "medical-005",
+   "medical-015"
+  ]
+ },
+ {
+  "id": "h2027-04",
+  "year": 2027,
+  "level": "likely",
+  "family": "humanoids",
+  "confidence": "medium",
+  "statement_en": "More than 60,000 humanoids are shipped in the year. Research, education, entertainment and data collection remain a large share of the uses.",
+  "statement_fr": "Plus de 60 000 humanoïdes sont livrés dans l'année. La recherche, l'enseignement, le spectacle et la collecte de données restent une grande part des usages.",
+  "signals_en": "makers publishing robots in operation by customer and by task; or a fall in Chinese public purchases.",
+  "signals_fr": "des fabricants qui publient les robots en service par client et par tâche ; ou une chute des achats publics chinois.",
+  "basis": [
+   "humanoids-004",
+   "humanoids-005",
+   "humanoids-008",
+   "humanoids-031",
+   "economy-015"
+  ]
+ },
+ {
+  "id": "h2027-05",
+  "year": 2027,
+  "level": "likely",
+  "family": "regulation",
+  "confidence": "high",
+  "statement_en": "The EU Machinery Regulation applies from 20 January. The AI Act duties for the high-risk uses listed in Annex III start on 2 December; the AI requirements for machinery come later, by August 2028.",
+  "statement_fr": "Le règlement européen sur les machines s'applique à partir du 20 janvier. Les obligations du règlement IA pour les usages à haut risque de l'annexe III commencent le 2 décembre ; les exigences d'IA pour les machines viennent plus tard, d'ici août 2028.",
+  "signals_en": "a new postponement published in the Official Journal.",
+  "signals_fr": "un nouveau report publié au Journal officiel.",
+  "basis": [
+   "regulation-014",
+   "regulation-015",
+   "regulation-016"
+  ]
+ },
+ {
+  "id": "h2027-06",
+  "year": 2027,
+  "level": "likely",
+  "family": "domestic",
+  "confidence": "high",
+  "statement_en": "Most robots that people own at home are still vacuum cleaners and mowers, sold by the tens of millions a year.",
+  "statement_fr": "La plupart des robots que l'on possède chez soi restent des aspirateurs et des tondeuses, vendus par dizaines de millions par an.",
+  "signals_en": "a household manipulator selling more than 100,000 units.",
+  "signals_fr": "un robot domestique à bras vendu à plus de 100 000 exemplaires.",
+  "basis": [
+   "domestic-004",
+   "domestic-007",
+   "domestic-011"
+  ]
+ },
+ {
+  "id": "h2027-07",
+  "year": 2027,
+  "level": "likely",
+  "family": "quadrupeds",
+  "confidence": "medium",
+  "statement_en": "Legged robots keep their paid work in inspection and security, while a large share of units goes to education and entertainment.",
+  "statement_fr": "Les robots à pattes gardent leur travail payé dans l'inspection et la sécurité, tandis qu'une grande part des unités va à l'enseignement et au spectacle.",
+  "signals_en": "a parcel delivery fleet of more than 1,000 legged robots.",
+  "signals_fr": "une flotte de livraison de plus de 1 000 robots à pattes.",
+  "basis": [
+   "quadrupeds-003",
+   "quadrupeds-005",
+   "quadrupeds-007",
+   "quadrupeds-008"
+  ]
+ },
+ {
+  "id": "h2027-08",
+  "year": 2027,
+  "level": "unlikely",
+  "family": "humanoids",
+  "confidence": "medium",
+  "statement_en": "At least one customer runs more than 100 humanoids on the same repeated task at one site, with a published failure rate.",
+  "statement_fr": "Au moins un client fait travailler plus de 100 humanoïdes à une même tâche répétée sur un site, avec un taux d'échec publié.",
+  "signals_en": "results of the GXO trials due from 2027 and of the next tests at Hyundai; intervention rates below one a day per robot.",
+  "signals_fr": "les résultats des essais prévus chez GXO à partir de 2027 et des prochains tests chez Hyundai ; moins d'une intervention par jour et par robot.",
+  "basis": [
+   "humanoids-024",
+   "humanoids-027",
+   "humanoids-028",
+   "humanoids-039"
+  ]
+ },
+ {
+  "id": "h2027-09",
+  "year": 2027,
+  "level": "possible",
+  "family": "stack_safety",
+  "confidence": "medium",
+  "statement_en": "ISO 25785-1, the standard for industrial robots that must balance to stay upright, is published.",
+  "statement_fr": "La norme ISO 25785-1, pour les robots industriels qui doivent s'équilibrer pour rester debout, est publiée.",
+  "signals_en": "the draft reaching the enquiry stage (40) before summer.",
+  "signals_fr": "le projet qui passe au stade enquête (40) avant l'été.",
+  "basis": [
+   "stack-safety-002",
+   "stack-safety-001"
+  ]
+ },
+ {
+  "id": "h2027-10",
+  "year": 2027,
+  "level": "possible",
+  "family": "drones",
+  "confidence": "medium",
+  "statement_en": "The US rule for routine flights beyond line of sight takes effect and delivery spreads to more suburbs.",
+  "statement_fr": "La règle américaine sur les vols réguliers hors vue prend effet et la livraison s'étend à d'autres banlieues.",
+  "signals_en": "publication in the Federal Register, then the first permits.",
+  "signals_fr": "la publication au Federal Register, puis les premières autorisations.",
+  "basis": [
+   "drones-006",
+   "drones-009",
+   "drones-010"
+  ]
+ },
+ {
+  "id": "h2027-11",
+  "year": 2027,
+  "level": "possible",
+  "family": "stack_ai",
+  "confidence": "medium",
+  "statement_en": "A robot model passes 50% success on RoboChallenge Table30 V2, against 31% at the end of 2026.",
+  "statement_fr": "Un modèle de robot dépasse 50 % de réussite sur RoboChallenge Table30 V2, contre 31 % fin 2026.",
+  "signals_en": "the leaderboard itself; results repeated by a second laboratory.",
+  "signals_fr": "le classement lui-même ; des résultats refaits par un second laboratoire.",
+  "basis": [
+   "stack-ai-016",
+   "stack-ai-014",
+   "stack-ai-034"
+  ]
+ },
+ {
+  "id": "h2027-12",
+  "year": 2027,
+  "level": "possible",
+  "family": "domestic",
+  "confidence": "medium",
+  "statement_en": "Home humanoids reach some thousands of customers, with remote help from staff for unknown tasks.",
+  "statement_fr": "Des humanoïdes domestiques arrivent chez quelques milliers de clients, avec l'aide à distance d'employés pour les tâches inconnues.",
+  "signals_en": "1X publishing a delivery count; the share of time under remote control.",
+  "signals_fr": "1X qui publie un nombre de livraisons ; la part du temps passée sous contrôle à distance.",
+  "basis": [
+   "humanoids-019",
+   "domestic-017",
+   "domestic-018",
+   "domestic-019"
+  ]
+ },
+ {
+  "id": "h2027-13",
+  "year": 2027,
+  "level": "unlikely",
+  "family": "humanoids",
+  "confidence": "medium",
+  "statement_en": "Tesla or 1X reaches the production rates it has mentioned: 20,000 Optimus a week, 100,000 NEO a year.",
+  "statement_fr": "Tesla ou 1X atteint les cadences évoquées : 20 000 Optimus par semaine, 100 000 NEO par an.",
+  "signals_en": "an official unit count above 1,000 a week before the summer.",
+  "signals_fr": "un nombre officiel d'unités supérieur à 1 000 par semaine avant l'été.",
+  "basis": [
+   "forecasts-026",
+   "forecasts-027",
+   "humanoids-010",
+   "humanoids-019",
+   "manipulation-010"
+  ]
+ },
+ {
+  "id": "h2027-14",
+  "year": 2027,
+  "level": "unlikely",
+  "family": "manipulation",
+  "confidence": "high",
+  "statement_en": "Five-finger hands replace grippers and suction cups on production lines.",
+  "statement_fr": "Les mains à cinq doigts remplacent les pinces et les ventouses sur les lignes de production.",
+  "signals_en": "an independent durability test above several million loaded cycles.",
+  "signals_fr": "un essai de durabilité indépendant au-delà de plusieurs millions de cycles en charge.",
+  "basis": [
+   "manipulation-007",
+   "manipulation-011",
+   "manipulation-004",
+   "manipulation-008"
+  ]
+ },
+ {
+  "id": "h2030-15",
+  "year": 2030,
+  "level": "likely",
+  "family": "industrial",
+  "confidence": "medium",
+  "statement_en": "Annual industrial robot installations are between 650,000 and 950,000.",
+  "statement_fr": "Les installations annuelles de robots industriels se situent entre 650 000 et 950 000.",
+  "signals_en": "a recession in electronics or cars, or trade barriers that split the market.",
+  "signals_fr": "une récession dans l'électronique ou l'automobile, ou des barrières commerciales qui coupent le marché en deux.",
+  "basis": [
+   "forecasts-003",
+   "industrial-001",
+   "industrial-002"
+  ]
+ },
+ {
+  "id": "h2030-16",
+  "year": 2030,
+  "level": "likely",
+  "family": "logistics",
+  "confidence": "medium",
+  "statement_en": "Mobile robots and robotic storage are ordinary equipment in new large warehouses. People still handle exceptions and many item types.",
+  "statement_fr": "Les robots mobiles et le stockage robotisé sont un équipement ordinaire des grands entrepôts neufs. Des personnes traitent encore les exceptions et beaucoup de types d'articles.",
+  "signals_en": "more closures like those of Kroger, or a published picking rate above 95% of items without help.",
+  "signals_fr": "d'autres fermetures comme celles de Kroger, ou un taux publié de plus de 95 % des articles saisis sans aide.",
+  "basis": [
+   "logistics-002",
+   "logistics-009",
+   "logistics-012",
+   "manipulation-017"
+  ]
+ },
+ {
+  "id": "h2030-17",
+  "year": 2030,
+  "level": "likely",
+  "family": "vehicles",
+  "confidence": "medium",
+  "statement_en": "Driverless taxis run in several dozen cities on at least three continents, inside mapped areas.",
+  "statement_fr": "Des taxis sans conducteur roulent dans plusieurs dizaines de villes sur au moins trois continents, à l'intérieur de zones cartographiées.",
+  "signals_en": "a positive margin per ride in audited accounts; the UN rules carried into EU law.",
+  "signals_fr": "une marge positive par course dans des comptes audités ; les règles de l'ONU reprises dans le droit européen.",
+  "basis": [
+   "vehicles-003",
+   "vehicles-017",
+   "regulation-004",
+   "regulation-005",
+   "vehicles-026"
+  ]
+ },
+ {
+  "id": "h2030-18",
+  "year": 2030,
+  "level": "likely",
+  "family": "manipulation",
+  "confidence": "medium",
+  "statement_en": "Suction cups and two or three-finger grippers still do most robotic picking in factories and warehouses.",
+  "statement_fr": "Les ventouses et les pinces à deux ou trois doigts font encore l'essentiel de la prise robotisée en usine et en entrepôt.",
+  "signals_en": "multi-finger hands sold with a warranty in loaded cycles.",
+  "signals_fr": "des mains à plusieurs doigts vendues avec une garantie en cycles en charge.",
+  "basis": [
+   "manipulation-004",
+   "manipulation-007",
+   "manipulation-011"
+  ]
+ },
+ {
+  "id": "h2030-19",
+  "year": 2030,
+  "level": "likely",
+  "family": "defence",
+  "confidence": "medium",
+  "statement_en": "Remote-controlled and partly autonomous drones and ground robots are standard military equipment. No binding treaty bans autonomous weapons in general.",
+  "statement_fr": "Les drones et robots terrestres télécommandés ou en partie autonomes sont un équipement militaire courant. Aucun traité contraignant n'interdit les armes autonomes en général.",
+  "signals_en": "the 2028 meeting on conventional weapons agreeing on a binding text.",
+  "signals_fr": "la réunion de 2028 sur les armes classiques qui adopte un texte contraignant.",
+  "basis": [
+   "defence-005",
+   "defence-008",
+   "defence-013",
+   "defence-014"
+  ]
+ },
+ {
+  "id": "h2030-20",
+  "year": 2030,
+  "level": "likely",
+  "family": "humanoids",
+  "confidence": "low",
+  "statement_en": "More than 130,000 humanoids are shipped in the year, slightly below the lowest 2030 forecast collected here (ABI Research, about 141,000 by our sum, geography not stated).",
+  "statement_fr": "Plus de 130 000 humanoïdes sont livrés dans l'année, un peu moins que la prévision la plus basse recueillie ici pour 2030 (ABI Research, environ 141 000 selon notre somme, zone non précisée).",
+  "signals_en": "shipments flat for two years, or a wave of bankruptcies among Chinese makers.",
+  "signals_fr": "des livraisons stables pendant deux ans, ou une vague de faillites chez les fabricants chinois.",
+  "basis": [
+   "forecasts-013",
+   "forecasts-008",
+   "humanoids-008",
+   "economy-014"
+  ]
+ },
+ {
+  "id": "h2030-21",
+  "year": 2030,
+  "level": "likely",
+  "family": "agriculture",
+  "confidence": "medium",
+  "statement_en": "Milking robots and targeted spraying spread. Fruit picking by robot remains a small share of harvests.",
+  "statement_fr": "Les robots de traite et la pulvérisation ciblée s'étendent. La cueillette de fruits par robot reste une petite part des récoltes.",
+  "signals_en": "a picking robot sold by the thousands.",
+  "signals_fr": "un robot cueilleur vendu par milliers.",
+  "basis": [
+   "agriculture-002",
+   "agriculture-011",
+   "agriculture-008",
+   "agriculture-009"
+  ]
+ },
+ {
+  "id": "h2030-22",
+  "year": 2030,
+  "level": "possible",
+  "family": "humanoids",
+  "confidence": "low",
+  "statement_en": "Humanoid shipments pass 750,000 a year. IDC expects more than that, and Goldman Sachs about 890,000.",
+  "statement_fr": "Les livraisons d'humanoïdes dépassent 750 000 par an. IDC en attend davantage, et Goldman Sachs environ 890 000.",
+  "signals_en": "repeat orders from factories, not from laboratories or public buyers.",
+  "signals_fr": "des commandes renouvelées par des usines, et non par des laboratoires ou des acheteurs publics.",
+  "basis": [
+   "forecasts-013",
+   "forecasts-004",
+   "forecasts-016"
+  ]
+ },
+ {
+  "id": "h2030-23",
+  "year": 2030,
+  "level": "possible",
+  "family": "stack_ai",
+  "confidence": "medium",
+  "statement_en": "In a known workplace, a robot learns a new handling task in less than an hour of examples and succeeds more than 99% of the time, measured by the customer.",
+  "statement_fr": "Dans un lieu de travail connu, un robot apprend une nouvelle tâche de manutention avec moins d'une heure d'exemples et réussit plus de 99 % du temps, mesuré par le client.",
+  "signals_en": "mean time between failures published by a maker or a customer.",
+  "signals_fr": "un temps moyen entre pannes publié par un fabricant ou un client.",
+  "basis": [
+   "stack-ai-025",
+   "stack-ai-012",
+   "stack-ai-019",
+   "industrial-019"
+  ]
+ },
+ {
+  "id": "h2030-24",
+  "year": 2030,
+  "level": "possible",
+  "family": "stack_hardware",
+  "confidence": "low",
+  "statement_en": "Magnets made outside China cover a significant share of Western robot production.",
+  "statement_fr": "Les aimants fabriqués hors de Chine couvrent une part notable de la production occidentale de robots.",
+  "signals_en": "new export limits if the China-US arrangement, extended to 10 July 2027, is not renewed; plants outside China reaching volume.",
+  "signals_fr": "de nouvelles limites d'exportation si l'arrangement entre la Chine et les États-Unis, prolongé au 10 juillet 2027, n'est pas renouvelé ; des usines hors de Chine qui atteignent le volume.",
+  "basis": [
+   "stack-hardware-020",
+   "stack-hardware-021",
+   "stack-hardware-024",
+   "stack-hardware-027"
+  ]
+ },
+ {
+  "id": "h2030-25",
+  "year": 2030,
+  "level": "possible",
+  "family": "soft",
+  "confidence": "low",
+  "statement_en": "Electrically driven soft muscles are sold inside at least one ordinary product.",
+  "statement_fr": "Des muscles souples à commande électrique sont vendus dans au moins un produit courant.",
+  "signals_en": "published lifetimes in millions of cycles at lower voltage.",
+  "signals_fr": "des durées de vie publiées en millions de cycles à tension plus basse.",
+  "basis": [
+   "soft-007",
+   "soft-008"
+  ]
+ },
+ {
+  "id": "h2030-26",
+  "year": 2030,
+  "level": "possible",
+  "family": "art",
+  "confidence": "low",
+  "statement_en": "A small studio can buy a repeatable robot arm able to carry a cinema camera for less than 10,000 euros.",
+  "statement_fr": "Un petit studio peut acheter pour moins de 10 000 euros un bras robot répétable capable de porter une caméra de cinéma.",
+  "signals_en": "open arms with a payload above 5 kg and Dragonframe or timecode support.",
+  "signals_fr": "des bras ouverts portant plus de 5 kg, avec prise en charge de Dragonframe ou du timecode.",
+  "basis": [
+   "art-002",
+   "art-005",
+   "art-007",
+   "industrial-032"
+  ]
+ },
+ {
+  "id": "h2030-27",
+  "year": 2030,
+  "level": "unlikely",
+  "family": "humanoids",
+  "confidence": "high",
+  "statement_en": "Humanoid shipments reach 6 million a year, the upper end of the projections collected by BCG.",
+  "statement_fr": "Les livraisons d'humanoïdes atteignent 6 millions par an, le haut des projections recensées par BCG.",
+  "signals_en": "more than 500,000 units shipped in 2028.",
+  "signals_fr": "plus de 500 000 unités livrées en 2028.",
+  "basis": [
+   "forecasts-016",
+   "humanoids-004"
+  ]
+ },
+ {
+  "id": "h2030-28",
+  "year": 2030,
+  "level": "unlikely",
+  "family": "domestic",
+  "confidence": "high",
+  "statement_en": "More than one household in a hundred in rich countries owns a robot able to do varied chores alone.",
+  "statement_fr": "Plus d'un foyer sur cent dans les pays riches possède un robot capable de faire seul des tâches ménagères variées.",
+  "signals_en": "an independent test above 90% success in unknown homes.",
+  "signals_fr": "un essai indépendant au-dessus de 90 % de réussite dans des logements inconnus.",
+  "basis": [
+   "stack-ai-007",
+   "domestic-018",
+   "domestic-021"
+  ]
+ },
+ {
+  "id": "h2030-29",
+  "year": 2030,
+  "level": "unlikely",
+  "family": "medical",
+  "confidence": "high",
+  "statement_en": "A robot performs whole operations on patients in ordinary care without a surgeon in control.",
+  "statement_fr": "Un robot mène des opérations entières sur des patients, en soins courants, sans chirurgien aux commandes.",
+  "signals_en": "a first authorisation for a complete autonomous step in humans.",
+  "signals_fr": "une première autorisation pour une étape autonome complète chez l'humain.",
+  "basis": [
+   "medical-015",
+   "medical-018",
+   "medical-019"
+  ]
+ },
+ {
+  "id": "h2035-30",
+  "year": 2035,
+  "level": "likely",
+  "family": "industrial",
+  "confidence": "medium",
+  "statement_en": "More than 7 million industrial robots are in operation. Our arithmetic: installations at the 2025 level or above, and a service life of about twelve years.",
+  "statement_fr": "Plus de 7 millions de robots industriels sont en service. Calcul de l'atlas : des installations au moins égales à celles de 2025 et une durée de vie d'environ douze ans.",
+  "signals_en": "annual installations falling below 500,000 for several years.",
+  "signals_fr": "des installations annuelles sous 500 000 pendant plusieurs années.",
+  "basis": [
+   "industrial-001",
+   "industrial-002",
+   "forecasts-003"
+  ]
+ },
+ {
+  "id": "h2035-31",
+  "year": 2035,
+  "level": "likely",
+  "family": "vehicles",
+  "confidence": "medium",
+  "statement_en": "Driverless taxis are ordinary in many large US and Chinese cities, and driverless trucks run on some fixed motorway routes.",
+  "statement_fr": "Les taxis sans conducteur sont ordinaires dans beaucoup de grandes villes américaines et chinoises, et des camions sans conducteur roulent sur certaines liaisons autoroutières fixes.",
+  "signals_en": "operators leaving the market because of the cost of scaling, as when GM stopped funding Cruise in December 2024.",
+  "signals_fr": "des exploitants qui quittent le marché à cause du coût de la montée en échelle, comme quand GM a cessé de financer Cruise en décembre 2024.",
+  "basis": [
+   "vehicles-001",
+   "vehicles-020",
+   "vehicles-022",
+   "vehicles-024"
+  ]
+ },
+ {
+  "id": "h2035-32",
+  "year": 2035,
+  "level": "likely",
+  "family": "medical",
+  "confidence": "medium",
+  "statement_en": "Some surgical steps are done by the robot on its own, with a surgeon who supervises and can take over.",
+  "statement_fr": "Certaines étapes chirurgicales sont faites par le robot seul, sous la surveillance d'un chirurgien qui peut reprendre la main.",
+  "signals_en": "human trials of autonomous steps from 2028 on.",
+  "signals_fr": "des essais chez l'humain d'étapes autonomes à partir de 2028.",
+  "basis": [
+   "medical-015",
+   "medical-016",
+   "medical-017",
+   "medical-019"
+  ]
+ },
+ {
+  "id": "h2035-33",
+  "year": 2035,
+  "level": "likely",
+  "family": "jobs",
+  "confidence": "medium",
+  "statement_en": "The effect on employment differs by country, trade and age, and no single figure describes it.",
+  "statement_fr": "L'effet sur l'emploi diffère selon le pays, le métier et l'âge, et aucun chiffre unique ne le décrit.",
+  "signals_en": "studies covering learning robots and not only industrial arms.",
+  "signals_fr": "des études qui portent sur les robots apprenants, et pas seulement sur les bras industriels.",
+  "basis": [
+   "jobs-002",
+   "jobs-003",
+   "jobs-004",
+   "jobs-006",
+   "jobs-008"
+  ]
+ },
+ {
+  "id": "h2035-34",
+  "year": 2035,
+  "level": "possible",
+  "family": "humanoids",
+  "confidence": "low",
+  "statement_en": "Between 1 and 6 million humanoids are shipped in the year.",
+  "statement_fr": "Entre 1 et 6 millions d'humanoïdes sont livrés dans l'année.",
+  "signals_en": "cost per hour measured on site below local wages; hands lasting a full year of work.",
+  "signals_fr": "un coût horaire mesuré sur site inférieur au salaire local ; des mains qui tiennent une année de travail.",
+  "basis": [
+   "forecasts-005",
+   "forecasts-009",
+   "forecasts-014",
+   "economy-012",
+   "economy-013"
+  ]
+ },
+ {
+  "id": "h2035-35",
+  "year": 2035,
+  "level": "possible",
+  "family": "domestic",
+  "confidence": "low",
+  "statement_en": "A robot tidies, folds and loads a dishwasher in most homes it has never seen, with rare outside help.",
+  "statement_fr": "Un robot range, plie et charge un lave-vaisselle dans la plupart des logements qu'il n'a jamais vus, avec une aide extérieure rare.",
+  "signals_en": "independent home tests, and insurers covering the risk.",
+  "signals_fr": "des essais indépendants à domicile, et des assureurs qui couvrent le risque.",
+  "basis": [
+   "stack-ai-007",
+   "stack-ai-001",
+   "stack-ai-003",
+   "domestic-019"
+  ]
+ },
+ {
+  "id": "h2035-36",
+  "year": 2035,
+  "level": "possible",
+  "family": "stack_safety",
+  "confidence": "medium",
+  "statement_en": "Legged robots work close to people without fences under published standards.",
+  "statement_fr": "Des robots à jambes travaillent près de personnes sans barrière, selon des normes publiées.",
+  "signals_en": "public accident data by type of robot.",
+  "signals_fr": "des données publiques d'accidents par type de robot.",
+  "basis": [
+   "stack-safety-002",
+   "stack-safety-003",
+   "stack-safety-005",
+   "humanoids-046"
+  ]
+ },
+ {
+  "id": "h2035-37",
+  "year": 2035,
+  "level": "possible",
+  "family": "agriculture",
+  "confidence": "low",
+  "statement_en": "Robots pick strawberries or apples at the cost of a human crew in several countries.",
+  "statement_fr": "Des robots cueillent fraises ou pommes au coût d'une équipe humaine dans plusieurs pays.",
+  "signals_en": "picking speed and bruising published by independent growers.",
+  "signals_fr": "vitesse de cueillette et fruits abîmés publiés par des producteurs indépendants.",
+  "basis": [
+   "agriculture-008",
+   "agriculture-009"
+  ]
+ },
+ {
+  "id": "h2035-38",
+  "year": 2035,
+  "level": "unlikely",
+  "family": "humanoids",
+  "confidence": "medium",
+  "statement_en": "Humanoid shipments reach 10 million a year, the Bank of America projection.",
+  "statement_fr": "Les livraisons d'humanoïdes atteignent 10 millions par an, la projection de Bank of America.",
+  "signals_en": "more than 1 million units shipped in 2030.",
+  "signals_fr": "plus d'un million d'unités livrées en 2030.",
+  "basis": [
+   "forecasts-009",
+   "forecasts-014",
+   "humanoids-001"
+  ]
+ },
+ {
+  "id": "h2035-39",
+  "year": 2035,
+  "level": "unlikely",
+  "family": "manipulation",
+  "confidence": "medium",
+  "statement_en": "A robot hand equals the human hand in dexterity, touch and working life at an ordinary price.",
+  "statement_fr": "Une main de robot égale la main humaine en dextérité, en toucher et en durée de vie, à un prix ordinaire.",
+  "signals_en": "touch sensors sold in volume that keep their calibration for a year.",
+  "signals_fr": "des capteurs tactiles vendus en volume qui gardent leur étalonnage un an.",
+  "basis": [
+   "forecasts-031",
+   "manipulation-009",
+   "stack-hardware-015",
+   "stack-hardware-029"
+  ]
+ },
+ {
+  "id": "h2035-40",
+  "year": 2035,
+  "level": "unlikely",
+  "family": "jobs",
+  "confidence": "high",
+  "statement_en": "Most manual occupations are fully automated.",
+  "statement_fr": "La plupart des métiers manuels sont entièrement automatisés.",
+  "signals_en": "a fall in the number of jobs in ten large manual trades at once.",
+  "signals_fr": "une baisse simultanée du nombre d'emplois dans dix grands métiers manuels.",
+  "basis": [
+   "forecasts-034",
+   "jobs-008",
+   "jobs-006"
+  ]
+ },
+ {
+  "id": "h2040-41",
+  "year": 2040,
+  "level": "likely",
+  "family": "industrial",
+  "confidence": "medium",
+  "statement_en": "Most working robots still have no human shape: arms, mobile platforms, vehicles, drones, cleaning machines.",
+  "statement_fr": "La plupart des robots au travail n'ont toujours pas de forme humaine : bras, plateformes mobiles, véhicules, drones, machines de nettoyage.",
+  "signals_en": "humanoids outselling mobile warehouse robots.",
+  "signals_fr": "des humanoïdes plus vendus que les robots mobiles d'entrepôt.",
+  "basis": [
+   "industrial-002",
+   "logistics-002",
+   "domestic-004"
+  ]
+ },
+ {
+  "id": "h2040-42",
+  "year": 2040,
+  "level": "possible",
+  "family": "economy",
+  "confidence": "low",
+  "statement_en": "Japan reaches its target of about 10 million AI robots introduced.",
+  "statement_fr": "Le Japon atteint son objectif d'environ 10 millions de robots IA introduits.",
+  "signals_en": "the 2030 checkpoint of 350,000 robots.",
+  "signals_fr": "le point d'étape de 350 000 robots en 2030.",
+  "basis": [
+   "forecasts-021",
+   "forecasts-023"
+  ]
+ },
+ {
+  "id": "h2040-43",
+  "year": 2040,
+  "level": "possible",
+  "family": "stack_ai",
+  "confidence": "low",
+  "statement_en": "Unaided machines are technically able to do every task better and more cheaply than people, whether or not they are used that way. The last large survey of AI researchers, made in 2024, puts the 50% date at 2042; other evidence on robot costs points much later.",
+  "statement_fr": "Des machines sans aide sont techniquement capables de faire toutes les tâches mieux et moins cher que les humains, qu'on les emploie ainsi ou non. La dernière grande enquête auprès de chercheurs en IA, faite en 2024, situe la date à 50 % en 2042 ; d'autres données sur le coût des robots indiquent une date bien plus tardive.",
+  "signals_en": "the next edition of the survey, and physical benchmarks at human level.",
+  "signals_fr": "la prochaine édition de l'enquête, et des bancs d'essai physiques au niveau humain.",
+  "basis": [
+   "forecasts-033",
+   "forecasts-034",
+   "stack-ai-014",
+   "forecasts-040"
+  ]
+ },
+ {
+  "id": "h2040-44",
+  "year": 2040,
+  "level": "unlikely",
+  "family": "humanoids",
+  "confidence": "medium",
+  "statement_en": "300 million humanoids are in service, the Bank of America projection.",
+  "statement_fr": "300 millions d'humanoïdes sont en service, la projection de Bank of America.",
+  "signals_en": "annual shipments above 10 million before 2035.",
+  "signals_fr": "des livraisons annuelles au-dessus de 10 millions avant 2035.",
+  "basis": [
+   "forecasts-010",
+   "forecasts-009"
+  ]
+ },
+ {
+  "id": "h2027-45",
+  "year": 2027,
+  "level": "unlikely",
+  "family": "stack_ai",
+  "confidence": "medium",
+  "statement_en": "A visitor gives a home robot any ordinary task, live, and it succeeds most of the time. This is a stricter version, written for the atlas, of an idea from Sam Altman: the demonstration comparable to ChatGPT would be giving a task to a robot and watching it happen.",
+  "statement_fr": "Un visiteur donne en direct une tâche ordinaire quelconque à un robot domestique, qui réussit la plupart du temps. C'est une version plus exigeante, écrite pour l'atlas, d'une idée de Sam Altman : la démonstration comparable à ChatGPT serait de donner une tâche à un robot et de le voir la faire.",
+  "signals_en": "a public demonstration where the audience chooses the tasks and failures are counted.",
+  "signals_fr": "une démonstration publique où l'assistance choisit les tâches et où les échecs sont comptés.",
+  "basis": [
+   "forecasts-041",
+   "forecasts-042",
+   "stack-ai-041",
+   "stack-ai-007"
+  ]
+ },
+ {
+  "id": "h2030-46",
+  "year": 2030,
+  "level": "unlikely",
+  "family": "humanoids",
+  "confidence": "medium",
+  "statement_en": "Humanoids do general physical work at very low cost. Bill Gates reports estimates from two or three years to about eight years for this.",
+  "statement_fr": "Des humanoïdes font du travail physique général à très bas coût. Bill Gates rapporte des estimations allant de deux ou trois ans à environ huit ans.",
+  "signals_en": "cost per hour measured on site, without a supervisor; intervention rates below one a day.",
+  "signals_fr": "un coût horaire mesuré sur site, sans superviseur ; moins d'une intervention par jour.",
+  "basis": [
+   "forecasts-038",
+   "jobs-024",
+   "humanoids-027",
+   "economy-012",
+   "humanoids-001"
+  ]
+ },
+ {
+  "id": "h2030-47",
+  "year": 2030,
+  "level": "likely",
+  "family": "jobs",
+  "confidence": "medium",
+  "statement_en": "Measured effects of AI on employment come first from software in office work, and not from humanoids.",
+  "statement_fr": "Les effets mesurés de l'IA sur l'emploi viennent d'abord des logiciels dans le travail de bureau, et non des humanoïdes.",
+  "signals_en": "a study that finds an effect of learning robots on employment at national level.",
+  "signals_fr": "une étude qui trouve un effet des robots apprenants sur l'emploi à l'échelle d'un pays.",
+  "basis": [
+   "jobs-015",
+   "jobs-017",
+   "jobs-020",
+   "jobs-024",
+   "forecasts-035"
+  ]
+ },
+ {
+  "id": "h2035-48",
+  "year": 2035,
+  "level": "unlikely",
+  "family": "economy",
+  "confidence": "medium",
+  "statement_en": "Robots are cheaper than people for 10% of US work. The Anthropic study puts this about 40 years away at the past rate of price decline.",
+  "statement_fr": "Les robots coûtent moins cher que les humains pour 10 % du travail aux États-Unis. L'étude d'Anthropic situe ce point à environ 40 ans au rythme passé de baisse des prix.",
+  "signals_en": "robot prices, installation included, falling by more than 10% a year.",
+  "signals_fr": "des prix de robots, installation comprise, qui baissent de plus de 10 % par an.",
+  "basis": [
+   "jobs-024",
+   "forecasts-040",
+   "industrial-033"
+  ]
+ },
+ {
+  "id": "h2040-49",
+  "year": 2040,
+  "level": "unlikely",
+  "family": "economy",
+  "confidence": "low",
+  "statement_en": "Robots build houses, grow food and do surgery at large scale. Bill Gates says robots will be able to do these things in about 20 years, around 2046, unless society chooses to slow down, and that he could be wrong; he does not speak of scale.",
+  "statement_fr": "Des robots construisent des maisons, cultivent des aliments et opèrent à grande échelle. Bill Gates dit que des robots en seront capables dans environ 20 ans, vers 2046, sauf si la société choisit de ralentir, et qu'il peut se tromper ; il ne parle pas d'échelle.",
+  "signals_en": "unit costs published by building firms and farms.",
+  "signals_fr": "des coûts unitaires publiés par des entreprises du bâtiment et des exploitations agricoles.",
+  "basis": [
+   "forecasts-039",
+   "agriculture-008",
+   "medical-015"
+  ]
+ }
+]
