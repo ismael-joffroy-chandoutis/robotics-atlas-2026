@@ -4,6 +4,8 @@
 
 Studies of industrial robots give different answers by country, and a 2025 review of 33 studies finds a minimal overall effect. The recent alarm on young workers concerns generative AI in office work, not robots, and the size of the effect is debated. A study by the AI company Anthropic, rated by its own model, finds that robots can do 74% of physical tasks, mostly in controlled settings, but compete on cost with people for only 0.3% of work.
 
+Are manual trades safer than office work? The entrepreneur Éric Larchevêque says that a plumber will be better protected than a graduate, because an old cellar is hard for a robot. The facts here point the same way for now, without proving it: two leading models scored 0 of 36 on six everyday tasks with a real robot, and work led by an operator still dominates on building sites. He expects robots to catch up one day and gives no date.
+
 ## What may come
 
 - **2030, likely** (confidence: medium). Measured effects of AI on employment come first from software in office work, and not from humanoids. Signals to watch: a study that finds an effect of learning robots on employment at national level.
@@ -45,3 +47,4 @@ Studies of industrial robots give different answers by country, and a 2025 revie
 - The official US unemployment rate was 4.0% in November 2026, but payroll employment did not grow that month (6,000 fewer jobs). (checked in a primary or independent source, [The Employment Situation, November 2026](https://www.bls.gov/news.release/archives/empsit_12042026.htm), 2026-12-04)
 - In 2016 Geoffrey Hinton said people should stop training new radiologists, because AI would do better than them within five years, ten at most. (forecast, [Fortune on Hinton's 2016 forecast](https://fortune.com/2026/05/04/godfather-of-ai-geoffrey-hinton-radiologists-future-of-work-tech-ai-job-anxiety/), 2026-05-04)
 - The number of practising US radiologists rose 12% between 2010 and 2022, and the American College of Radiology says demand for imaging keeps rising faster than supply. (checked in a primary or independent source, [Radiology pipeline expanding slower than medicine as a whole](https://www.eurekalert.org/news-releases/1142335), 2026-09-02)
+- In a video of 20 December 2026, the French entrepreneur Éric Larchevêque says a plumber will be better protected from automation than graduates of elite schools, because changing a pipe in an old cellar is still very hard for a robot. He adds that robotics will probably catch up with manual trades, without a date. This is an opinion, not a study. (estimate or opinion, [Éric Larchevêque, Si l'IA peut tout faire, à quoi servez-vous ? (3:48)](https://www.youtube.com/watch?v=a9g_zW4f90Q&t=228s), 2026-12-20)

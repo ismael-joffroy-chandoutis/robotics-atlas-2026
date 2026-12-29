@@ -20,8 +20,8 @@
 - [Training data and remote operation](stack-data.md): 13 facts
 - [Parts: actuators, touch, batteries, computing](stack-hardware.md): 30 facts
 - [Safety and security](stack-safety.md): 9 facts
-- [Money, prices and countries](economy.md): 23 facts
-- [Jobs](jobs.md): 33 facts
+- [Money, prices and countries](economy.md): 24 facts
+- [Jobs](jobs.md): 34 facts
 - [Rules](regulation.md): 23 facts
 - [Published forecasts](forecasts.md): 43 facts
 - [Cinema and art](art.md): 23 facts

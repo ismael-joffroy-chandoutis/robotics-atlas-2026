@@ -20,8 +20,8 @@
 - [Données d'entraînement et téléopération](stack-data.fr.md) : 13 faits
 - [Pièces : actionneurs, toucher, batteries, calcul](stack-hardware.fr.md) : 30 faits
 - [Sûreté et sécurité informatique](stack-safety.fr.md) : 9 faits
-- [Argent, prix et pays](economy.fr.md) : 23 faits
-- [Emploi](jobs.fr.md) : 33 faits
+- [Argent, prix et pays](economy.fr.md) : 24 faits
+- [Emploi](jobs.fr.md) : 34 faits
 - [Règles](regulation.fr.md) : 23 faits
 - [Prévisions publiées](forecasts.fr.md) : 43 faits
 - [Cinéma et art](art.fr.md) : 23 faits

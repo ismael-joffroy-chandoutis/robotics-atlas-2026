@@ -51,7 +51,7 @@ Of 18 company promises in the list due by the end of 2026, 13 were missed, 3 wer
 
 - [families/](families/README.md): one sheet per field, in English and French, with a short text, what may come, the robots and every fact.
 - `data/`: the same data in JSON and CSV. [SCHEMA.md](data/SCHEMA.md) gives the format.
-  - `facts`: 573 facts. `robots`: 101 machines. `demos`: 42 films and events, with control, speed and editing as stated by the source.
+  - `facts`: 575 facts. `robots`: 101 machines. `demos`: 42 films and events, with control, speed and editing as stated by the source.
   - `track_record`: 33 past predictions and their outcome. `horizons`: 49 statements about the future. `humanoid_forecasts`: published sales forecasts.
 - `docs/`: the interactive page, one file, no dependency.
 - `scripts/`: the builder of the page, sheets and CSV files, and the builder of the figures.

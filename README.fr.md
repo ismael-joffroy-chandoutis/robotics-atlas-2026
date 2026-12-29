@@ -51,7 +51,7 @@ Sur 18 promesses d'entreprises de la liste dues avant la fin de 2026, 13 ont ét
 
 - [families/](families/README.fr.md) : une fiche par domaine, en français et en anglais, avec un court texte, ce qui peut arriver, les robots et tous les faits.
 - `data/` : les mêmes données en JSON et en CSV. [SCHEMA.md](data/SCHEMA.md) donne le format (en anglais).
-  - `facts` : 573 faits. `robots` : 101 machines. `demos` : 42 films et événements, avec la commande, la vitesse et le montage selon la source.
+  - `facts` : 575 faits. `robots` : 101 machines. `demos` : 42 films et événements, avec la commande, la vitesse et le montage selon la source.
   - `track_record` : 33 prévisions passées et leur résultat. `horizons` : 49 énoncés sur l'avenir. `humanoid_forecasts` : les prévisions de ventes publiées.
 - `docs/` : la page interactive, un seul fichier, sans dépendance.
 - `scripts/` : le générateur de la page, des fiches et des CSV, et celui des figures.
